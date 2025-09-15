@@ -1,0 +1,269 @@
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .all-\[unset\] {
+    all: unset;
+  }
+}
+
+:root {
+  --accentaccent-2: rgba(198, 227, 229, 1);
+  --body-large-bold-font-family: "Sofia Pro", Helvetica;
+  --body-large-bold-font-size: 18px;
+  --body-large-bold-font-style: normal;
+  --body-large-bold-font-weight: 700;
+  --body-large-bold-letter-spacing: 0px;
+  --body-large-bold-line-height: 110%;
+  --body-normal-bold-font-family: "Sofia Pro", Helvetica;
+  --body-normal-bold-font-size: 16px;
+  --body-normal-bold-font-style: normal;
+  --body-normal-bold-font-weight: 700;
+  --body-normal-bold-letter-spacing: 0px;
+  --body-normal-bold-line-height: 135%;
+  --body-normal-medium-font-family: "Sofia Pro", Helvetica;
+  --body-normal-medium-font-size: 16px;
+  --body-normal-medium-font-style: normal;
+  --body-normal-medium-font-weight: 500;
+  --body-normal-medium-letter-spacing: 0px;
+  --body-normal-medium-line-height: 135%;
+  --body-normal-regular-font-family: "Sofia Pro", Helvetica;
+  --body-normal-regular-font-size: 16px;
+  --body-normal-regular-font-style: normal;
+  --body-normal-regular-font-weight: 400;
+  --body-normal-regular-letter-spacing: 0px;
+  --body-normal-regular-line-height: 145%;
+  --body-small-bold-font-family: "Sofia Pro", Helvetica;
+  --body-small-bold-font-size: 14px;
+  --body-small-bold-font-style: normal;
+  --body-small-bold-font-weight: 700;
+  --body-small-bold-letter-spacing: 0px;
+  --body-small-bold-line-height: 130%;
+  --body-small-regular-font-family: "Sofia Pro", Helvetica;
+  --body-small-regular-font-size: 14px;
+  --body-small-regular-font-style: normal;
+  --body-small-regular-font-weight: 400;
+  --body-small-regular-letter-spacing: 0px;
+  --body-small-regular-line-height: 145%;
+  --body-xlarge-bold-font-family: "Sofia Pro", Helvetica;
+  --body-xlarge-bold-font-size: 20px;
+  --body-xlarge-bold-font-style: normal;
+  --body-xlarge-bold-font-weight: 700;
+  --body-xlarge-bold-letter-spacing: 0px;
+  --body-xlarge-bold-line-height: 130%;
+  --brandprimary: rgba(4, 38, 40, 1);
+  --brandsecondary: rgba(112, 185, 190, 1);
+  --card-shadow: 0px 2px 16px 0px rgba(6, 51, 54, 0.1);
+  --cta: rgba(53, 53, 53, 1);
+  --dark: rgba(10, 37, 51, 1);
+  --heading-heading-3-font-family: "Sofia Pro", Helvetica;
+  --heading-heading-3-font-size: 24px;
+  --heading-heading-3-font-style: normal;
+  --heading-heading-3-font-weight: 700;
+  --heading-heading-3-letter-spacing: 0px;
+  --heading-heading-3-line-height: 135%;
+  --m3-title-large-emphasized-font-family: "Roboto", Helvetica;
+  --m3-title-large-emphasized-font-size: 22px;
+  --m3-title-large-emphasized-font-style: normal;
+  --m3-title-large-emphasized-font-weight: 500;
+  --m3-title-large-emphasized-letter-spacing: 0px;
+  --m3-title-large-emphasized-line-height: 28px;
+  --mainblack: rgba(34, 23, 42, 1);
+  --neutraldark: rgba(10, 37, 51, 1);
+  --neutralgrey-1: rgba(72, 82, 95, 1);
+  --neutralgrey-2: rgba(151, 162, 176, 1);
+  --neutralgrey-3: rgba(204, 212, 222, 1);
+  --neutralgrey-4: rgba(230, 235, 242, 1);
+  --neutraltrue-white: rgba(255, 255, 255, 1);
+  --white: rgba(255, 255, 255, 1);
+}
+
+:root {
+  --animate-spin: spin 1s linear infinite;
+}
+
+.animate-fade-in {
+  animation: fade-in 1s var(--animation-delay, 0s) ease forwards;
+}
+
+.animate-fade-up {
+  animation: fade-up 1s var(--animation-delay, 0s) ease forwards;
+}
+
+.animate-marquee {
+  animation: marquee var(--duration) infinite linear;
+}
+
+.animate-marquee-vertical {
+  animation: marquee-vertical var(--duration) linear infinite;
+}
+
+.animate-shimmer {
+  animation: shimmer 8s infinite;
+}
+
+.animate-spin {
+  animation: var(--animate-spin);
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(1turn);
+  }
+}
+
+@keyframes image-glow {
+  0% {
+    opacity: 0;
+    animation-timing-function: cubic-bezier(0.74, 0.25, 0.76, 1);
+  }
+
+  10% {
+    opacity: 0.7;
+    animation-timing-function: cubic-bezier(0.12, 0.01, 0.08, 0.99);
+  }
+
+  to {
+    opacity: 0.4;
+  }
+}
+
+@keyframes fade-in {
+  0% {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes fade-up {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes shimmer {
+  0%,
+  90%,
+  to {
+    background-position: calc(-100% - var(--shimmer-width)) 0;
+  }
+
+  30%,
+  60% {
+    background-position: calc(100% + var(--shimmer-width)) 0;
+  }
+}
+
+@keyframes marquee {
+  0% {
+    transform: translate(0);
+  }
+
+  to {
+    transform: translateX(calc(-100% - var(--gap)));
+  }
+}
+
+@keyframes marquee-vertical {
+  0% {
+    transform: translateY(0);
+  }
+
+  to {
+    transform: translateY(calc(-100% - var(--gap)));
+  }
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222.2 47.4% 11.2%;
+
+    --muted: 210 40% 96.1%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222.2 47.4% 11.2%;
+
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+
+    --card: transparent;
+    --card-foreground: 222.2 47.4% 11.2%;
+
+    --primary: 222.2 47.4% 11.2%;
+    --primary-foreground: 210 40% 98%;
+
+    --secondary: 210 40% 96.1%;
+    --secondary-foreground: 222.2 47.4% 11.2%;
+
+    --accent: 210 40% 96.1%;
+    --accent-foreground: 222.2 47.4% 11.2%;
+
+    --destructive: 0 100% 50%;
+    --destructive-foreground: 210 40% 98%;
+
+    --ring: 215 20.2% 65.1%;
+
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 224 71% 4%;
+    --foreground: 213 31% 91%;
+
+    --muted: 223 47% 11%;
+    --muted-foreground: 215.4 16.3% 56.9%;
+
+    --accent: 216 34% 17%;
+    --accent-foreground: 210 40% 98%;
+
+    --popover: 224 71% 4%;
+    --popover-foreground: 215 20.2% 65.1%;
+
+    --border: 216 34% 17%;
+    --input: 216 34% 17%;
+
+    --card: transparent;
+    --card-foreground: 213 31% 91%;
+
+    --primary: 210 40% 98%;
+    --primary-foreground: 222.2 47.4% 1.2%;
+
+    --secondary: 222.2 47.4% 11.2%;
+    --secondary-foreground: 210 40% 98%;
+
+    --destructive: 0 63% 31%;
+    --destructive-foreground: 210 40% 98%;
+
+    --ring: 216 34% 17%;
+
+    --radius: 0.5rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+}
